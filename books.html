@@ -259,7 +259,7 @@ hide_title: true
             position: relative;
             padding-left: 30px;
             margin: 0 0 10px;
-            max-height: 2000px;
+            max-height: none;
             overflow: hidden;
             transition: max-height 0.45s cubic-bezier(0.4, 0, 0.2, 1),
                         opacity 0.35s ease;
@@ -1184,7 +1184,25 @@ hide_title: true
 <script>
     function toggleYear(element) {
         const section = element.closest('.year-section');
-        section.classList.toggle('collapsed');
+        const shelf = section.querySelector('.books-shelf');
+        const expanding = section.classList.contains('collapsed'); // 当前折叠 → 要展开
+
+        if (expanding) {
+            // 展开：先移除折叠态，再锁定到真实高度过渡展开
+            section.classList.remove('collapsed');
+            const h = shelf.scrollHeight;
+            shelf.style.maxHeight = '0px';
+            void shelf.offsetHeight; // 强制 reflow，确保从 0 过渡
+            shelf.style.maxHeight = h + 'px';
+            setTimeout(() => { shelf.style.maxHeight = ''; }, 500);
+        } else {
+            // 折叠：先锁到真实高度，再过渡到 0
+            const h = shelf.scrollHeight;
+            shelf.style.maxHeight = h + 'px';
+            void shelf.offsetHeight;
+            shelf.style.maxHeight = '0px';
+            section.classList.add('collapsed');
+        }
     }
 
     // Image loading with fade-in; on error remove the img so the CSS fallback cover shows
