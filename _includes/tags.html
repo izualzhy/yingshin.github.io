@@ -50,9 +50,9 @@
     {%- endfor -%}
 
     {% comment %}
-      确保低调标签（read、courses）的按钮存在，即使只有这些标签的文章在服务端被过滤掉了
+      确保低调标签（列表见 _config.yml 的 low_profile_tags）的按钮存在，即使只有这些标签的文章在服务端被过滤掉了
     {% endcomment %}
-    {%- assign _low_profile_tags = 'read,courses' | split: ',' -%}
+    {%- assign _low_profile_tags = site.low_profile_tags | default: empty -%}
     {%- for _lptag in _low_profile_tags -%}
       {%- assign _has_lp_tag = false -%}
       {%- for _tag in _tags -%}

@@ -177,6 +177,13 @@ analytics:
     anonymize_ip: false # Anonymize IP tracking for Analytics
 
 
+## => Low profile tags
+##############################
+# 只有单标签且 tag 在此列表中的文章，默认不在首页/文章列表显示（归档页、标签页仍可见）。
+# 想开放某类笔记直接从这个列表里去掉即可；留空或删除此项则不隐藏任何文章。
+low_profile_tags:
+  - read
+
 ## => Build
 ##############################
 markdown    : kramdown

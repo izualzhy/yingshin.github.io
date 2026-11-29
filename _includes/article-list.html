@@ -9,9 +9,9 @@
 
 {% comment %}
   归档页需要显示所有文章，包括只有低调标签的文章
-  首页需要过滤掉只有低调标签的文章（read、courses 等非技术总结类）
+  首页需要过滤掉只有低调标签的文章（列表见 _config.yml 的 low_profile_tags）
 {% endcomment %}
-{%- assign _low_profile_tags = 'read,courses' | split: ',' -%}
+{%- assign _low_profile_tags = site.low_profile_tags | default: empty -%}
 {%- if include.type != 'brief' or include.group_by != 'year' -%}
   {%- assign _filter_read = include.filter_read | default: true -%}
   {%- if _filter_read -%}

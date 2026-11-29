@@ -629,6 +629,9 @@ hide_title: true
         .modal-cover {
             flex-shrink: 0;
             width: 260px;
+            /* 高度不随右侧笔记拉伸：固定 2/3 书衣比例，长笔记时垂直居中 */
+            align-self: center;
+            aspect-ratio: 2 / 3;
             position: relative;
             overflow: hidden;
             background: #f0f0f0;

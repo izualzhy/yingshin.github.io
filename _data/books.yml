@@ -46,6 +46,14 @@
 #   douban_link: https://book.douban.com/subject/38434147/
 #   note:
 
+- name: "清晰思考：将平凡时刻转化为非凡成果"
+  author: "[加]沙恩·帕里什"
+  cover: https://izualzhy.cn/assets/images/book/weread_3300113800.jpg
+  start_date: 2026-11-24
+  finish_date:
+  douban_link: https://weread.qq.com/web/reader/f2f324c0813ab92f4g0107cd
+  note:
+
 - name: 恶意
   author: 东野圭吾
   cover: https://izualzhy.cn/assets/images/book/weread_3300020529.jpg
@@ -54,13 +62,13 @@
   douban_link: https://weread.qq.com/web/reader/f7932970813ab6e84g019b96
   note: 旧书重读，这次多了些不一样的感悟。<br/><br/> 上次读，惊叹于作者的叙事能力，同一个故事用不同的多个视角展开，真相逐渐显露。对“恶意”的理解其次。<br/><br/> 这次读，更多的开始关注书里各个角色的人性，和不同的利益出发点(恶意的来源)。在微信读书上读，翻翻评论，有种跳出第四堵墙的感觉：评论里同样有固有的标签、基于虚假叙事下的缜密的逻辑推导、对故事的联想 等等。读者可能也在作者展开真相的过程中，被带偏，臆想了不同的真相。幸亏故事里的加贺警官，不放弃任何疑点，努力探寻所有的可能性。果然还是《新参者》里的加贺啊。
 
-- name: "非对称风险"
-  author: "纳西姆·尼古拉斯·塔勒布"
-  cover: https://izualzhy.cn/assets/images/book/weread_23934823.jpg
-  start_date: 2026-11-14
-  finish_date:
-  douban_link: https://weread.qq.com/web/reader/26a32c10716d376726aee58
-  note:
+# - name: "非对称风险"
+#   author: "纳西姆·尼古拉斯·塔勒布"
+#   cover: https://izualzhy.cn/assets/images/book/weread_23934823.jpg
+#   start_date: 2026-11-14
+#   finish_date:
+#   douban_link: https://weread.qq.com/web/reader/26a32c10716d376726aee58
+#   note:
 
 - name: "古龙经典-陆小凤传奇（共 7 册）"
   author: 古龙

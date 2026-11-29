@@ -3,16 +3,16 @@
   <i class="fas fa-pen-nib"></i> 声明：本站点文章内容均为古法手作，仅用 AI 辅助，没有使用 AI 生成（代码、图片、公式、格式化除外）。
 </div>
 
-{%- assign _low_profile_tags = 'read,courses' | split: ',' -%}
+{%- assign _low_profile_tags = site.low_profile_tags | default: empty -%}
 {%- assign _content_note = nil -%}
 {%- assign _content_note_icon = nil -%}
+{%- comment %}
+  只给仍在 low_profile_tags 里的标签加提示；课程笔记已放开，不再显示 Course Note
+{%- endcomment %}
 {%- if page.tags.size == 1 and _low_profile_tags contains page.tags[0] -%}
   {%- if page.tags[0] == 'read' -%}
     {%- assign _content_note = 'Reading Note · 个人阅读记录' -%}
     {%- assign _content_note_icon = '📖' -%}
-  {%- elsif page.tags[0] == 'courses' -%}
-    {%- assign _content_note = 'Course Note · 课程学习记录' -%}
-    {%- assign _content_note_icon = '📝' -%}
   {%- endif -%}
 {%- endif -%}
 {%- if _content_note -%}

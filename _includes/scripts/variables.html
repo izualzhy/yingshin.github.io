@@ -29,7 +29,8 @@
       site: {
         toc: {
           selectors: '{{ site.toc.selectors | default: site.data.variables.default.toc.selectors }}'
-        }
+        },
+        low_profile_tags: {{ site.low_profile_tags | default: empty | jsonify }}
       },
       paths: {
         search_js: '{{ _paths_search_js }}'
