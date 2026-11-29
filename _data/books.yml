@@ -90,9 +90,9 @@
   author: "[越]奇普·萱"
   cover: https://cdn.weread.qq.com/weread/cover/79/cpplatform_v1cb2ihoo1mpe7kxzqg2qk/t8_cpplatform_v1cb2ihoo1mpe7kxzqg2qk1770627880.jpg
   start_date: 2026-10-18
-  finish_date:
+  finish_date: 2026-11-28
   douban_link: https://weread.qq.com/web/reader/d02328c0813abb2b0g0114d5
-  note:
+  note: <a href="https://izualzhy.cn/AI-Engineering_Building-Applications-with-Foundation-Models">《AI工程：大模型应用开发实战》笔记</a>
 
 - name: "深度学习入门：基于Python的理论与实现"
   author: "[日］斋藤康毅"
