@@ -180,8 +180,15 @@ analytics:
 ## => Low profile tags
 ##############################
 # 只有单标签且 tag 在此列表中的文章，默认不在首页/文章列表显示（归档页、标签页仍可见）。
-# 想开放某类笔记直接从这个列表里去掉即可；留空或删除此项则不隐藏任何文章。
-low_profile_tags:
+# 当前留空：read、courses 都已放开。想重新隐藏某类笔记，把标签加回来即可，例如：
+# low_profile_tags:
+#   - read
+#   - courses
+low_profile_tags: []
+
+# 视觉弱化标签：列表页里单标签命中此列表的文章，标题降为次级灰，技术文章保持墨黑。
+# 只改层级不改可见性；想取消弱化留空即可（archive_muted_tags: []）。
+archive_muted_tags:
   - read
 
 ## => Build

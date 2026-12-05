@@ -122,7 +122,12 @@
         {%- endif -%}
       {%- endif -%}
       {%- include snippets/get-locale-string.html key='ARTICLE_LIST_DATE_FORMAT' -%}
-      <li class="item" itemscope itemtype="http://schema.org/BlogPosting" data-tags="{{ _tags }}">
+      {%- assign _muted_tags = site.archive_muted_tags | default: empty -%}
+      {%- assign _item_class = 'item' -%}
+      {%- if _muted_tags contains _article.tags[0] and _article.tags.size == 1 -%}
+        {%- assign _item_class = 'item item--muted' -%}
+      {%- endif -%}
+      <li class="{{ _item_class }}" itemscope itemtype="http://schema.org/BlogPosting" data-tags="{{ _tags }}">
         <div class="item__content">
           {%- if include.show_info -%}
             <span class="item__meta">{{ _article.date | date: __return }}</span>

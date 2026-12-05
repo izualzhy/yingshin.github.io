@@ -216,4 +216,18 @@ ul.toc {
   }
 }
 
+// === 列表页弱化：阅读笔记让位于技术长文 ===
+// 只降文字明度，不改字号/行高/结构，技术文章仍是页面的主旋律。
+// 列表在 _config.yml 的 archive_muted_tags 里配置，留空即取消。
+.item--muted {
+  .item__header {
+    @include link-colors(mix($text-color-l, $background-color, 75%), $main-color-1);
+    font-size: 0.875em;
+  }
+
+  .item__meta {
+    color: mix($text-color-l, $background-color, 55%);
+  }
+}
+
 /* end custom scss snippet */
